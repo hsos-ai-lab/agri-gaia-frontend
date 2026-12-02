@@ -31,7 +31,6 @@ import AppRegistrationOutlinedIcon from '@mui/icons-material/AppRegistrationOutl
 import OpenInNewOutlinedIcon from '@mui/icons-material/OpenInNewOutlined';
 import FitnessCenterIcon from '@mui/icons-material/FitnessCenter';
 import HubIcon from '@mui/icons-material/Hub';
-import TranslateIcon from '@mui/icons-material/Translate';
 import StorageIcon from '@mui/icons-material/Storage';
 import Inventory2Icon from '@mui/icons-material/Inventory2';
 import BuildIcon from '@mui/icons-material/Build';
@@ -153,12 +152,6 @@ export default function SideNav() {
             link: fusekiBasicAuthUrl,
             external: true,
             icon: <HubIcon />,
-        },
-        {
-            text: 'Ontologies',
-            link: createSubdomainUrl('webvowl'),
-            external: true,
-            icon: <TranslateIcon />,
         },
         {
             text: 'Portainer',
