@@ -71,7 +71,7 @@ This repository contains the single-page web application of the [Agri-Gaia platf
 | **Network** | Manage Eclipse Dataspace Connector connections, catalogs and transfers |
 | **Licenses** | Review third-party licenses of the platform |
 
-The side navigation also links to the integrated platform tools: JupyterHub notebooks, the MinIO object store, the Fuseki triple store, WebVOWL ontologies, Portainer and the Grafana monitoring dashboards.
+The side navigation also links to the integrated platform tools: JupyterHub notebooks, the MinIO object store, the Fuseki triple store, Portainer and the Grafana monitoring dashboards.
 
 ## 🧰 Tech Stack
 
